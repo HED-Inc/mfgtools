@@ -28,6 +28,7 @@
 * POSSIBILITY OF SUCH DAMAGE.
 *
 */
+#include <cstdint>
 #include <string>
 #include <stdarg.h>
 #include <locale>
